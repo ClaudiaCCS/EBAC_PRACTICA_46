@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<coverage generated="1795839065797" clover="3.2.0">
+  <project timestamp="1795839065798" name="All files">
+    <metrics statements="118" coveredstatements="118" conditionals="71" coveredconditionals="64" methods="36" coveredmethods="36" elements="225" coveredelements="218" complexity="0" loc="118" ncloc="118" packages="5" files="5" classes="5"/>
+    <package name="__tests__">
+      <metrics statements="0" coveredstatements="0" conditionals="0" coveredconditionals="0" methods="0" coveredmethods="0"/>
+      <file name="styleMock.ts" path="C:\MIS_ARCHIVOS\EBAC\CARPETA_TEMP\PRACTICA_41\src\__tests__\styleMock.ts">
+        <metrics statements="0" coveredstatements="0" conditionals="0" coveredconditionals="0" methods="0" coveredmethods="0"/>
+      </file>
+    </package>
+    <package name="components.GuideForm">
+      <metrics statements="35" coveredstatements="35" conditionals="13" coveredconditionals="13" methods="7" coveredmethods="7"/>
+      <file name="GuideForm.tsx" path="C:\MIS_ARCHIVOS\EBAC\CARPETA_TEMP\PRACTICA_41\src\components\GuideForm\GuideForm.tsx">
+        <metrics statements="35" coveredstatements="35" conditionals="13" coveredconditionals="13" methods="7" coveredmethods="7"/>
+        <line num="12" count="14" type="stmt"/>
+        <line num="14" count="14" type="stmt"/>
+        <line num="15" count="25" type="stmt"/>
+        <line num="18" count="14" type="stmt"/>
+        <line num="19" count="14" type="stmt"/>
+        <line num="21" count="14" type="stmt"/>
+        <line num="22" count="14" type="cond" truecount="2" falsecount="0"/>
+        <line num="24" count="5" type="stmt"/>
+        <line num="25" count="1" type="stmt"/>
+        <line num="26" count="1" type="stmt"/>
+        <line num="29" count="5" type="stmt"/>
+        <line num="33" count="14" type="stmt"/>
+        <line num="34" count="14" type="stmt"/>
+        <line num="41" count="14" type="stmt"/>
+        <line num="42" count="5" type="stmt"/>
+        <line num="43" count="5" type="stmt"/>
+        <line num="44" count="5" type="stmt"/>
+        <line num="46" count="5" type="stmt"/>
+        <line num="47" count="5" type="stmt"/>
+        <line num="49" count="5" type="stmt"/>
+        <line num="59" count="5" type="cond" truecount="2" falsecount="0"/>
+        <line num="66" count="1" type="stmt"/>
+        <line num="67" count="1" type="stmt"/>
+        <line num="68" count="1" type="stmt"/>
+        <line num="72" count="4" type="stmt"/>
+        <line num="74" count="1" type="stmt"/>
+        <line num="78" count="4" type="cond" truecount="2" falsecount="0"/>
+        <line num="79" count="1" type="stmt"/>
+        <line num="80" count="1" type="stmt"/>
+        <line num="81" count="1" type="stmt"/>
+        <line num="85" count="3" type="stmt"/>
+        <line num="87" count="3" type="stmt"/>
+        <line num="88" count="3" type="stmt"/>
+        <line num="89" count="3" type="stmt"/>
+        <line num="92" count="14" type="stmt"/>
+      </file>
+    </package>
+    <package name="components.GuideList">
+      <metrics statements="43" coveredstatements="43" conditionals="40" coveredconditionals="34" methods="17" coveredmethods="17"/>
+      <file name="GuideList.tsx" path="C:\MIS_ARCHIVOS\EBAC\CARPETA_TEMP\PRACTICA_41\src\components\GuideList\GuideList.tsx">
+        <metrics statements="43" coveredstatements="43" conditionals="40" coveredconditionals="34" methods="17" coveredmethods="17"/>
+        <line num="10" count="1" type="stmt"/>
+        <line num="17" count="1" type="stmt"/>
+        <line num="24" count="1" type="stmt"/>
+        <line num="31" count="1" type="stmt"/>
+        <line num="32" count="41" type="stmt"/>
+        <line num="33" count="41" type="cond" truecount="2" falsecount="0"/>
+        <line num="36" count="1" type="stmt"/>
+        <line num="37" count="6" type="stmt"/>
+        <line num="38" count="6" type="stmt"/>
+        <line num="48" count="36" type="stmt"/>
+        <line num="51" count="36" type="stmt"/>
+        <line num="52" count="54" type="stmt"/>
+        <line num="54" count="36" type="stmt"/>
+        <line num="55" count="36" type="stmt"/>
+        <line num="56" count="36" type="stmt"/>
+        <line num="57" count="36" type="stmt"/>
+        <line num="60" count="36" type="stmt"/>
+        <line num="61" count="6" type="cond" truecount="1" falsecount="1"/>
+        <line num="64" count="6" type="cond" truecount="1" falsecount="1"/>
+        <line num="66" count="6" type="stmt"/>
+        <line num="67" count="6" type="stmt"/>
+        <line num="68" count="6" type="stmt"/>
+        <line num="69" count="6" type="stmt"/>
+        <line num="73" count="36" type="stmt"/>
+        <line num="75" count="36" type="stmt"/>
+        <line num="76" count="1" type="stmt"/>
+        <line num="78" count="1" type="cond" truecount="3" falsecount="1"/>
+        <line num="81" count="1" type="stmt"/>
+        <line num="89" count="1" type="stmt"/>
+        <line num="92" count="36" type="stmt"/>
+        <line num="93" count="6" type="stmt"/>
+        <line num="94" count="6" type="stmt"/>
+        <line num="97" count="36" type="stmt"/>
+        <line num="99" count="36" type="cond" truecount="2" falsecount="0"/>
+        <line num="100" count="6" type="stmt"/>
+        <line num="103" count="36" type="stmt"/>
+        <line num="125" count="35" type="stmt"/>
+        <line num="136" count="6" type="stmt"/>
+        <line num="147" count="6" type="stmt"/>
+        <line num="197" count="1" type="stmt"/>
+        <line num="202" count="16" type="stmt"/>
+        <line num="214" count="1" type="stmt"/>
+        <line num="264" count="6" type="stmt"/>
+      </file>
+    </package>
+    <package name="components.StatusPanel">
+      <metrics statements="18" coveredstatements="18" conditionals="10" coveredconditionals="10" methods="7" coveredmethods="7"/>
+      <file name="StatusPanel.tsx" path="C:\MIS_ARCHIVOS\EBAC\CARPETA_TEMP\PRACTICA_41\src\components\StatusPanel\StatusPanel.tsx">
+        <metrics statements="18" coveredstatements="18" conditionals="10" coveredconditionals="10" methods="7" coveredmethods="7"/>
+        <line num="7" count="7" type="stmt"/>
+        <line num="8" count="14" type="stmt"/>
+        <line num="11" count="7" type="stmt"/>
+        <line num="14" count="22" type="stmt"/>
+        <line num="15" count="22" type="stmt"/>
+        <line num="16" count="22" type="stmt"/>
+        <line num="17" count="22" type="stmt"/>
+        <line num="20" count="7" type="stmt"/>
+        <line num="21" count="28" type="cond" truecount="2" falsecount="0"/>
+        <line num="26" count="7" type="stmt"/>
+        <line num="27" count="7" type="stmt"/>
+        <line num="28" count="7" type="stmt"/>
+        <line num="29" count="7" type="stmt"/>
+        <line num="32" count="7" type="cond" truecount="2" falsecount="0"/>
+        <line num="33" count="7" type="cond" truecount="2" falsecount="0"/>
+        <line num="34" count="7" type="cond" truecount="2" falsecount="0"/>
+        <line num="36" count="7" type="stmt"/>
+        <line num="47" count="7" type="stmt"/>
+      </file>
+    </package>
+    <package name="store">
+      <metrics statements="22" coveredstatements="22" conditionals="8" coveredconditionals="7" methods="5" coveredmethods="5"/>
+      <file name="guidesSlice.ts" path="C:\MIS_ARCHIVOS\EBAC\CARPETA_TEMP\PRACTICA_41\src\store\guidesSlice.ts">
+        <metrics statements="22" coveredstatements="22" conditionals="8" coveredconditionals="7" methods="5" coveredmethods="5"/>
+        <line num="10" count="4" type="stmt"/>
+        <line num="17" count="4" type="stmt"/>
+        <line num="25" count="4" type="stmt"/>
+        <line num="30" count="14" type="stmt"/>
+        <line num="32" count="2" type="stmt"/>
+        <line num="36" count="14" type="cond" truecount="2" falsecount="0"/>
+        <line num="39" count="13" type="cond" truecount="2" falsecount="0"/>
+        <line num="40" count="1" type="stmt"/>
+        <line num="43" count="13" type="stmt"/>
+        <line num="48" count="13" type="stmt"/>
+        <line num="50" count="13" type="stmt"/>
+        <line num="57" count="13" type="stmt"/>
+        <line num="69" count="9" type="stmt"/>
+        <line num="71" count="9" type="stmt"/>
+        <line num="72" count="9" type="stmt"/>
+        <line num="75" count="9" type="cond" truecount="1" falsecount="1"/>
+        <line num="79" count="9" type="stmt"/>
+        <line num="81" count="9" type="cond" truecount="2" falsecount="0"/>
+        <line num="84" count="6" type="stmt"/>
+        <line num="85" count="6" type="stmt"/>
+        <line num="88" count="6" type="stmt"/>
+        <line num="100" count="4" type="stmt"/>
+      </file>
+    </package>
+  </project>
+</coverage>
